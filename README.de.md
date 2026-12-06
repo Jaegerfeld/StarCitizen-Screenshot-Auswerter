@@ -56,4 +56,4 @@ Nur Python-Standardbibliothek. Die Online-Version wird täglich (05:30 UTC, nach
 
 ## Lizenz
 
-BSD-3-Clause, siehe `LICENSE`. Inoffizielles Fan-Projekt, nicht mit Cloud Imperium Games verbunden. Star Citizen® ist eine Marke von CIG. Texterkennung: [Tesseract.js](https://github.com/naptha/tesseract.js) (Apache-2.0).
+BSD-3-Clause, siehe `LICENSE`. Inoffizielle Fan-Seite, nicht mit Cloud Imperium Games verbunden. Star Citizen® ist eine Marke von CIG; Spielinhalte © CIG. Alle Quellen mit Bedingungen: [QUELLEN.md](QUELLEN.md). Texterkennung: [Tesseract.js](https://github.com/naptha/tesseract.js) (Apache-2.0).
