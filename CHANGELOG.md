@@ -2,6 +2,11 @@
 
 Alle nennenswerten Änderungen an diesem Projekt. Format nach [Keep a Changelog](https://keepachangelog.com/de/1.0.0/), Versionierung nach [SemVer](https://semver.org/lang/de/).
 
+## [0.9.5] – 2026-12-15
+
+### Geändert
+- **Englische Ansicht:** Der Hinweis am Knopf „Neuesten Stand laden“ steht jetzt auch auf Englisch da.
+
 ## [0.9.4] – 2026-12-06
 
 ### Geändert
