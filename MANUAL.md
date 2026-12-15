@@ -6,7 +6,7 @@ The Screenshot Reader reads screenshots of the trade terminal in Star Citizen. Y
 
 ### Areas of the page
 
-- **Header:** language **DE | EN**, **Light / Dark**, **What’s new?** (changes per version) and **🔄 Load latest reference (GitHub)**. Below it **More tools** and the data line with the state of the reference (date, patch, number of commodities and shops).
+- **Header:** language **DE | EN**, **Light / Dark**, **What’s new?** (changes per version) and **🔄 Load latest reference (GitHub)**. Below it **More tools** and the data line with the state of the reference (date, patch, number of commodities and shops). Until you choose one, the page follows your browser's language.
 - **Drop area "Drop screenshots here":** drop images (PNG, JPG) or a folder. Or use **Choose images** or **Choose folder**. The `ocr_words.json` file from the Windows OCR goes here too.
 - **Progress:** bar and file list. For each image it shows ✓ or ✗, the detected client (German or English) and whether the image was read as angled or as a glass kiosk.
 - **Corner picker:** appears only for terminals captured at an angle, when the page cannot find the panel itself. You click four corners, then **Straighten and read**. **Clear corners** starts over, **Skip image** leaves the image out.

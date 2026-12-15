@@ -164,7 +164,8 @@ const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
 const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 // Formats a number with German digit grouping; empty for null/empty.
 const fmt=n=>n==null||n===''?'':Number(n).toLocaleString('de-DE');
-let lang=localStorage.getItem('sca_lang')||'de', theme=localStorage.getItem('sca_theme')||'dark';
+// Until a language has been chosen, follow the browser: German for German browsers, English for all others.
+let lang=localStorage.getItem('sca_lang')||(/^de/i.test(navigator.language||'')?'de':'en'), theme=localStorage.getItem('sca_theme')||'dark';
 const T={de:{ware:'Ware',preis:'Preis ¤/SCU',bestand:'Bestand SCU',status:'Status',stand:'Stand',bild:'Bild',hinweis:'Hinweise',pruefen:'PRÜFEN',edited:'geändert',
   shop:'Shop (star-head)',noloc:'Standort nicht erkannt – Shop bitte wählen. Tipp: Vor dem Screenshot im Feld „Deine Inventare“ den Standort auswählen.',
   pics:'Bilder',rows:'Zeilen',chk:'noch zu prüfen',okb:'Zeile bestätigen (Werte passen)',okAll:'Alle offenen in dieser Serie bestätigen',confirmed:'bestätigt',exportAsk:'Zeilen sind noch nicht geprüft (gelb). Trotzdem exportieren?',none:'Keine Waren erkannt – ist das ein Screenshot der Handelskonsole (Reiter Kaufen / Lokaler Marktwert)?',del:'Zeile entfernen',dl:'heruntergeladen',unknown:'unbekannt',series:'Serien',
