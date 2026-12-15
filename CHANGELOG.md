@@ -2,6 +2,11 @@
 
 Alle nennenswerten Änderungen an diesem Projekt. Format nach [Keep a Changelog](https://keepachangelog.com/de/1.0.0/), Versionierung nach [SemVer](https://semver.org/lang/de/).
 
+## [0.10.0] – 2026-12-15
+
+### Hinzugefügt
+- **„Was ist neu?“ auf Englisch.** In der englischen Ansicht steht das Changelog jetzt auf Englisch, alle Versionen bis zurück zu 0.1.0. Der Link unten führt dort auf die englische Datei auf GitHub.
+
 ## [0.9.5] – 2026-12-15
 
 ### Geändert
