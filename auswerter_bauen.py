@@ -58,7 +58,8 @@ def fill_header(html):
         The template text with all shared header/design placeholders filled in.
     """
     refresh = ('<button class="btn fh-btn" id="refBtn" type="button" title="Referenz (Waren, Shops, Preise) '
-               'vom Handels-Planer auf GitHub Pages laden">'
+               'vom Handels-Planer auf GitHub Pages laden / Load the reference (commodities, shops, prices) of the '
+               'trade planner from GitHub Pages">'
                f'🔄 {kz.bi("Neuesten Stand laden (GitHub)", "Load latest reference (GitHub)")}</button>')
     head = kz.header_html(
         "auswerter",
