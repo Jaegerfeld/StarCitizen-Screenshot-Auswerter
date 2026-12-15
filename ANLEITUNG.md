@@ -6,7 +6,7 @@ Der Screenshot-Auswerter liest Screenshots der Handelskonsole in Star Citizen au
 
 ### Bereiche der Seite
 
-- **Kopfzeile:** Sprache **DE | EN**, **Hell / Dunkel**, **Was ist neu?** (Änderungen je Version) und **🔄 Neuesten Stand laden (GitHub)**. Darunter **Weitere Tools** und die Datenzeile mit dem Stand der Referenz (Datum, Patch, Zahl der Waren und Shops).
+- **Kopfzeile:** Sprache **DE | EN**, **Hell / Dunkel**, **Was ist neu?** (Änderungen je Version) und **🔄 Neuesten Stand laden (GitHub)**. Darunter **Weitere Tools** und die Datenzeile mit dem Stand der Referenz (Datum, Patch, Zahl der Waren und Shops). Solange du nichts gewählt hast, gilt die Sprache deines Browsers.
 - **Ablagefeld „Screenshots hierher ziehen“:** Bilder (PNG, JPG) oder einen Ordner hineinziehen. Alternativ **Bilder wählen** oder **Ordner wählen**. Auch die Datei `ocr_words.json` der Windows-OCR gehört hierher.
 - **Fortschritt:** Balken und Dateiliste. Je Bild steht dort ✓ oder ✗, der erkannte Client (deutsch oder englisch) und ob das Bild schräg oder als Glas-Kiosk gelesen wurde.
 - **Ecken-Auswahl:** Erscheint nur bei schräg aufgenommenen Konsolen, wenn die Seite das Panel nicht selbst findet. Du klickst vier Ecken an, dann **Entzerren und lesen**. Mit **Ecken löschen** fängst du neu an, mit **Bild überspringen** lässt du das Bild aus.
